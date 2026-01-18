@@ -1,0 +1,45 @@
+/* VerticalTimeline.css */
+.timeline-container {
+  position: relative;
+  /* margin: 20px; */
+  padding-left: 40px;
+  border-left: 2px solid #3498db;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -9px;
+  width: 18px;
+  height: 18px;
+  background-color: #3498db;
+  border-radius: 50%;
+  top: 5px;
+}
+
+.timeline-content {
+  background: #f7f7f7;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.timeline-content h3 {
+  margin: 0;
+  font-size: 1.2em;
+  color: #333;
+}
+
+.timeline-content span {
+  font-size: 0.9em;
+  color: #777;
+}
+
+.timeline-content p {
+  margin-top: 10px;
+  font-size: 1em;
+  color: #555;
+}
